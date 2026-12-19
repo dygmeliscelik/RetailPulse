@@ -1,0 +1,121 @@
+﻿product_id,product_name,category,unit_cost,unit_price,stock_quantity,minimum_stock
+P0001,Kablosuz Kulaklık Model 001,Elektronik,8675.58,10759.99,25,7
+P0002,Pamuklu Tişört Model 002,Giyim,1217.68,1659.99,27,14
+P0003,Kahve Makinesi Model 003,Ev ve Yaşam,3575.63,4919.99,60,9
+P0004,Nemlendirici Krem Model 004,Kozmetik,745.13,1079.99,42,16
+P0005,Yoga Matı Model 005,Spor,3277.79,4149.99,25,12
+P0006,Filtre Kahve 500 g Model 006,Gıda,329.52,529.99,49,17
+P0007,Akıllı Saat Model 007,Elektronik,9583.13,13259.99,0,18
+P0008,Jean Pantolon Model 008,Giyim,1120.90,1489.99,38,15
+P0009,Masa Lambası Model 009,Ev ve Yaşam,1285.53,1739.99,11,24
+P0010,Güneş Koruyucu Model 010,Kozmetik,1439.00,2499.99,105,19
+P0011,Dambıl Seti Model 011,Spor,2701.56,4579.99,138,23
+P0012,Zeytinyağı 1 L Model 012,Gıda,398.81,699.99,21,21
+P0013,Bluetooth Hoparlör Model 013,Elektronik,9023.17,14389.99,34,24
+P0014,Kapüşonlu Sweatshirt Model 014,Giyim,1919.71,2999.99,43,22
+P0015,Nevresim Takımı Model 015,Ev ve Yaşam,3674.72,6259.99,150,23
+P0016,Şampuan Model 016,Kozmetik,261.79,429.99,105,23
+P0017,Koşu Ayakkabısı Model 017,Spor,2671.12,4209.99,25,8
+P0018,Kuru Meyve Paketi Model 018,Gıda,278.29,369.99,9,13
+P0019,Tablet Model 019,Elektronik,10567.20,17619.99,37,10
+P0020,Mont Model 020,Giyim,3473.64,4699.99,157,24
+P0021,Tava Seti Model 021,Ev ve Yaşam,7772.40,11369.99,33,5
+P0022,Cilt Serumu Model 022,Kozmetik,326.04,469.99,132,22
+P0023,Suluk Model 023,Spor,6374.20,10669.99,30,5
+P0024,Bal 450 g Model 024,Gıda,706.52,1299.99,34,24
+P0025,Monitör Model 025,Elektronik,17140.06,26519.99,59,9
+P0026,Spor Ayakkabı Model 026,Giyim,2466.98,4509.99,23,12
+P0027,Saklama Kabı Model 027,Ev ve Yaşam,8244.15,10759.99,10,13
+P0028,Parfüm Model 028,Kozmetik,125.43,199.99,141,24
+P0029,Pilates Bandı Model 029,Spor,5325.31,8949.99,0,22
+P0030,Bitki Çayı Model 030,Gıda,73.33,129.99,75,10
+P0031,Klavye Model 031,Elektronik,3729.17,4919.99,132,20
+P0032,Elbise Model 032,Giyim,1006.79,1399.99,27,5
+P0033,Havlu Seti Model 033,Ev ve Yaşam,7314.34,12559.99,16,14
+P0034,El Bakım Seti Model 034,Kozmetik,1006.85,1509.99,115,16
+P0035,Spor Çantası Model 035,Spor,1943.06,3339.99,25,13
+P0036,Kuruyemiş Karışımı Model 036,Gıda,330.87,489.99,2,10
+P0037,Powerbank Model 037,Elektronik,5996.36,10409.99,149,20
+P0038,Gömlek Model 038,Giyim,3198.01,5359.99,5,5
+P0039,Dekoratif Vazo Model 039,Ev ve Yaşam,2680.56,4799.99,60,19
+P0040,Yüz Temizleme Jeli Model 040,Kozmetik,1263.37,2059.99,129,22
+P0041,Futbol Topu Model 041,Spor,5339.04,6769.99,67,20
+P0042,Makarna Paketi Model 042,Gıda,424.40,669.99,83,12
+P0043,Web Kamera Model 043,Elektronik,11683.15,15189.99,108,17
+P0044,Çorap Seti Model 044,Giyim,1688.12,2269.99,110,22
+P0045,Su Isıtıcısı Model 045,Ev ve Yaşam,5228.32,8379.99,5,14
+P0046,Maskara Model 046,Kozmetik,340.56,599.99,70,14
+P0047,Atlama İpi Model 047,Spor,2856.88,3759.99,88,15
+P0048,Protein Bar Model 048,Gıda,848.56,1399.99,40,12
+P0049,Kablosuz Kulaklık Model 049,Elektronik,998.45,1429.99,36,15
+P0050,Pamuklu Tişört Model 050,Giyim,1462.40,1829.99,106,18
+P0051,Kahve Makinesi Model 051,Ev ve Yaşam,526.15,969.99,35,5
+P0052,Nemlendirici Krem Model 052,Kozmetik,1272.61,1689.99,52,23
+P0053,Yoga Matı Model 053,Spor,3034.98,4269.99,126,19
+P0054,Filtre Kahve 500 g Model 054,Gıda,403.89,659.99,0,10
+P0055,Akıllı Saat Model 055,Elektronik,11477.80,20149.99,67,9
+P0056,Jean Pantolon Model 056,Giyim,2423.02,4069.99,36,5
+P0057,Masa Lambası Model 057,Ev ve Yaşam,6177.82,7839.99,90,16
+P0058,Güneş Koruyucu Model 058,Kozmetik,1602.64,2619.99,61,20
+P0059,Dambıl Seti Model 059,Spor,5316.23,9769.99,123,19
+P0060,Zeytinyağı 1 L Model 060,Gıda,405.80,679.99,77,16
+P0061,Bluetooth Hoparlör Model 061,Elektronik,978.07,1619.99,35,11
+P0062,Kapüşonlu Sweatshirt Model 062,Giyim,1146.22,1989.99,38,19
+P0063,Nevresim Takımı Model 063,Ev ve Yaşam,4981.61,6489.99,1,14
+P0064,Şampuan Model 064,Kozmetik,863.52,1229.99,80,11
+P0065,Koşu Ayakkabısı Model 065,Spor,1819.27,2569.99,48,11
+P0066,Kuru Meyve Paketi Model 066,Gıda,48.51,69.99,29,7
+P0067,Tablet Model 067,Elektronik,1026.84,1319.99,153,22
+P0068,Mont Model 068,Giyim,2881.60,4399.99,94,16
+P0069,Tava Seti Model 069,Ev ve Yaşam,1174.35,1719.99,16,10
+P0070,Cilt Serumu Model 070,Kozmetik,960.95,1559.99,74,13
+P0071,Suluk Model 071,Spor,5593.36,7089.99,43,24
+P0072,Bal 450 g Model 072,Gıda,827.93,1049.99,18,21
+P0073,Monitör Model 073,Elektronik,9364.04,11769.99,166,22
+P0074,Spor Ayakkabı Model 074,Giyim,2468.42,3449.99,106,21
+P0075,Saklama Kabı Model 075,Ev ve Yaşam,8207.99,14349.99,60,20
+P0076,Parfüm Model 076,Kozmetik,917.16,1439.99,70,15
+P0077,Pilates Bandı Model 077,Spor,1001.63,1499.99,15,5
+P0078,Bitki Çayı Model 078,Gıda,387.76,599.99,44,6
+P0079,Klavye Model 079,Elektronik,9878.20,15459.99,13,5
+P0080,Elbise Model 080,Giyim,3305.53,5159.99,62,18
+P0081,Havlu Seti Model 081,Ev ve Yaşam,8475.88,13729.99,12,20
+P0082,El Bakım Seti Model 082,Kozmetik,517.53,729.99,51,7
+P0083,Spor Çantası Model 083,Spor,3473.49,6029.99,0,20
+P0084,Kuruyemiş Karışımı Model 084,Gıda,479.57,859.99,120,16
+P0085,Powerbank Model 085,Elektronik,14022.50,23909.99,17,12
+P0086,Gömlek Model 086,Giyim,1017.93,1739.99,78,20
+P0087,Dekoratif Vazo Model 087,Ev ve Yaşam,4273.32,6539.99,36,7
+P0088,Yüz Temizleme Jeli Model 088,Kozmetik,432.91,759.99,22,5
+P0089,Futbol Topu Model 089,Spor,3121.09,5119.99,59,14
+P0090,Makarna Paketi Model 090,Gıda,483.00,769.99,7,19
+P0091,Web Kamera Model 091,Elektronik,2607.81,3509.99,157,22
+P0092,Çorap Seti Model 092,Giyim,1586.51,2279.99,36,5
+P0093,Su Isıtıcısı Model 093,Ev ve Yaşam,7199.63,10319.99,43,19
+P0094,Maskara Model 094,Kozmetik,1491.40,2189.99,10,9
+P0095,Atlama İpi Model 095,Spor,3050.11,4009.99,143,23
+P0096,Protein Bar Model 096,Gıda,60.51,99.99,27,11
+P0097,Kablosuz Kulaklık Model 097,Elektronik,7849.25,13399.99,43,21
+P0098,Pamuklu Tişört Model 098,Giyim,1457.02,2279.99,153,21
+P0099,Kahve Makinesi Model 099,Ev ve Yaşam,4475.44,6449.99,4,5
+P0100,Nemlendirici Krem Model 100,Kozmetik,1783.01,2629.99,159,24
+P0101,Yoga Matı Model 101,Spor,3486.74,6239.99,39,11
+P0102,Filtre Kahve 500 g Model 102,Gıda,615.20,1109.99,25,6
+P0103,Akıllı Saat Model 103,Elektronik,8501.59,12249.99,45,12
+P0104,Jean Pantolon Model 104,Giyim,2298.49,3549.99,86,12
+P0105,Masa Lambası Model 105,Ev ve Yaşam,7114.98,11729.99,45,7
+P0106,Güneş Koruyucu Model 106,Kozmetik,493.16,649.99,48,11
+P0107,Dambıl Seti Model 107,Spor,415.21,579.99,17,7
+P0108,Zeytinyağı 1 L Model 108,Gıda,515.29,859.99,0,15
+P0109,Bluetooth Hoparlör Model 109,Elektronik,5328.86,9289.99,30,16
+P0110,Kapüşonlu Sweatshirt Model 110,Giyim,2732.57,4699.99,14,6
+P0111,Nevresim Takımı Model 111,Ev ve Yaşam,7472.70,12169.99,24,24
+P0112,Şampuan Model 112,Kozmetik,65.89,89.99,35,6
+P0113,Koşu Ayakkabısı Model 113,Spor,4790.93,7809.99,88,13
+P0114,Kuru Meyve Paketi Model 114,Gıda,508.90,699.99,64,22
+P0115,Tablet Model 115,Elektronik,16196.06,22649.99,51,14
+P0116,Mont Model 116,Giyim,797.77,1049.99,100,20
+P0117,Tava Seti Model 117,Ev ve Yaşam,4802.80,6799.99,8,11
+P0118,Cilt Serumu Model 118,Kozmetik,667.46,1219.99,77,23
+P0119,Suluk Model 119,Spor,5665.30,9949.99,76,16
+P0120,Bal 450 g Model 120,Gıda,262.66,389.99,20,6
