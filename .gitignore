@@ -1,3 +1,12 @@
 __pycache__/
 .pytest_cache/
 *.pyc
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local experiments and uploaded test data
+cls
+data/sales_upload.csv
+data/turkce_test.csv
