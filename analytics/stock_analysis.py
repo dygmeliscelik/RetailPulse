@@ -19,7 +19,7 @@ class StockAnalyzer:
     def get_available_products(self):
         return self.products.loc[self.products["stock_status"] == "In Stock"]
     def get_total_inventory_value(self):
-        return (self.products["stock_quantity"] * self.products["unit_cost"].sum())
+        return (self.products["stock_quantity"] * self.products["unit_cost"]).sum()
     def get_stock_status_distribution(self):
         return self.products["stock_status"].value_counts()
     def get_reorder_suggestions(self):
