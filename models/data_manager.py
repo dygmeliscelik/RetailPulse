@@ -14,9 +14,9 @@ class DataManager:
         return customers
 
     def validate_columns(self, sales, products, customers):
-        sales_columns = [...]
-        products_columns = [...]
-        customers_columns = [...]
+        sales_columns = ["sale_id","order_id","sale_date", "product_id","customer_id","quantity", "unit_price","discount_rate","unit_cost","city","payment_method"]
+        products_columns = ["product_id","product_name","category", "unit_cost", "unit_price","stock_quantity","minimum_stock"]
+        customers_columns = ["customer_id","customer_name","segment","city", "join_date"]
 
         if not all(column in sales.columns for column in sales_columns):
             raise ValueError("Satış dosyasında eksik sütun var.")
@@ -28,11 +28,82 @@ class DataManager:
             raise ValueError("Müşteri dosyasında eksik sütun var.")
 
         return True
+    def validate_data_types(self, data, numeric_columns):
+        invalid_columns = []
 
-    def check_missing_values(self,sales):
-        missing_values = sales.isnull().sum()
-        return missing_values
+        for column in numeric_columns:
+            if column in data.columns:
+                invalid_values = pd.to_numeric(
+                    data[column], errors="coerce"
+                ).isna() & data[column].notna()
 
+                if invalid_values.any():
+                    invalid_columns.append(column)
+
+        return invalid_columns
+    def validate_date_types(self, data, date_columns):
+        invalid_columns = []
+
+        for column in date_columns:
+            if column in data.columns:
+                converted_dates = pd.to_datetime(
+                data[column], errors="coerce"
+            )
+
+            invalid_values = (
+                converted_dates.isna() & data[column].notna()
+            )
+
+            if invalid_values.any():
+                invalid_columns.append(column)
+
+        return invalid_columns
+    
+    def validate_records(self, sales, products, customers):
+        invalid_records = {}
+
+    
+        invalid_records["sales"] = sales[
+            (sales["quantity"] <= 0) |
+            (sales["unit_price"] < 0) |
+            (sales["unit_cost"] < 0) |
+            (sales["discount_rate"] < 0) |
+            (sales["discount_rate"] > 1) |
+            (pd.to_datetime(sales["sale_date"], errors="coerce").isna())
+    ]
+
+    
+        invalid_records["products"] = products[
+            (products["unit_cost"] < 0) |
+            (products["unit_price"] < 0) |
+            (products["stock_quantity"] < 0) |
+            (products["minimum_stock"] < 0)
+    ]
+
+    
+        invalid_records["customers"] = customers[
+            customers["customer_id"].isna() |
+            customers["customer_name"].isna() |
+            customers["segment"].isna() |
+            (pd.to_datetime(customers["join_date"], errors="coerce").isna())
+    ]
+
+        return invalid_records
+    
+    def check_duplicates(self, sales, products, customers):
+        return {
+            "sales": sales[sales.duplicated()],
+            "products": products[products.duplicated()],
+            "customers": customers[customers.duplicated()]
+    }
+
+
+    def check_missing_values(self,sales, products, customers):
+        return {
+        "sales": sales.isnull().sum(),
+        "products": products.isnull().sum(),
+        "customers": customers.isnull().sum()
+    }
     def clean_sales_data(self):
         sales = pd.read_csv("data/sales_dirty.csv")
         initial_count = len(sales)
@@ -109,3 +180,7 @@ class DataManager:
         "Ürün verisi": products.shape,
         "Müşteri verisi": customers.shape
     }
+    def separate_valid_records(self, data, invalid_records):
+        valid_data = data.drop(index=invalid_records.index)
+
+        return valid_data, invalid_records
