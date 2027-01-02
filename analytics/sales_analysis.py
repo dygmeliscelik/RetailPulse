@@ -56,14 +56,19 @@ class SalesAnalyzer:
         if total_orders == 0:
             return 0
         return self.get_total_revenue() / total_orders
+    def get_order_values(self):
+        order_values = self.sales.groupby("order_id")["net_revenue"].sum()
+        return order_values
     def get_monthly_sales(self):
-        return self.sales["monthly_sales"]
+        monthly_sales = self.sales.groupby("month")["net_revenue"].sum()
+        return monthly_sales
     def get_daily_sales(self):
-        return self.sales["get_daily_sales"].sum
+        return self.sales.groupby("sale_date")["net_revenue"].sum()
     def get_city_sales(self):
-        return self.sales["get_city_sales"].sum
+        return self.sales.groupby("city")["net_revenue"].sum()
     def get_payment_distribution(self):
-        return self.sales["get_payment_distribution"].sum
+        return self.sales["payment_method"].value_counts()
     def get_monthly_growth(self):
-        return self.sales["get_monthly_growth"].sum
+        monthly_sales = self.get_monthly_sales()
+        return monthly_sales.pct_change() * 100
     
